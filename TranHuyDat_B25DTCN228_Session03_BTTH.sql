@@ -24,3 +24,6 @@ where id = 'P02';
 
 delete from product_skin
 where id = 'P03';
+
+SELECT * from product_skin
+where price > 300000;
